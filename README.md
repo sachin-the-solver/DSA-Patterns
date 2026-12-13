@@ -148,4 +148,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0002-add-two-numbers/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 <!---LeetCode Topics End-->
