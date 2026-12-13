@@ -151,5 +151,14 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1668-maximum-repeating-substring](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1668-maximum-repeating-substring](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1668-maximum-repeating-substring/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1668-maximum-repeating-substring](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1668-maximum-repeating-substring/) | Easy |
 <!---LeetCode Topics End-->
