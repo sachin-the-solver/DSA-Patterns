@@ -156,6 +156,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [1668-maximum-repeating-substring](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1668-maximum-repeating-substring/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
@@ -164,6 +165,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -177,4 +179,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 <!---LeetCode Topics End-->
