@@ -158,6 +158,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | ------- | ------- |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [1668-maximum-repeating-substring](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1668-maximum-repeating-substring/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,6 +168,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | ------- | ------- |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -183,4 +185,5 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 <!---LeetCode Topics End-->
