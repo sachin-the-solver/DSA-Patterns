@@ -144,6 +144,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0002-add-two-numbers/) | Medium |
+| [0070-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0070-climbing-stairs/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -156,6 +157,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0070-climbing-stairs/) | Easy |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [1668-maximum-repeating-substring](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -186,4 +188,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | ------- | ------- |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
