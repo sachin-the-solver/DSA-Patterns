@@ -1,14 +1,16 @@
 class Solution {
 public:
-    int rec(vector<int> &cost,int idx,vector<int> &dp){
-        if(idx<2) return cost[idx];
-        if(dp[idx]!=-1) return dp[idx];
-        int x=(idx<cost.size())? cost[idx]:0;
-        return dp[idx]=x+min(rec(cost,idx-1,dp),rec(cost,idx-2,dp));
-    }
     int minCostClimbingStairs(vector<int>& cost) {
         int n=cost.size();
         vector<int> dp(n+1,-1);
-        return rec(cost,n,dp);
+        dp[0]=cost[0];
+        dp[1]=cost[1];
+
+        for(int i=2;i<=n;i++){
+            int x=(i<n)?cost[i]:0;
+            dp[i]=x+min(dp[i-1],dp[i-2]);
+        }
+
+        return dp[n];
     }
 };
