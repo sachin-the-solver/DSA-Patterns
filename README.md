@@ -159,6 +159,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0198-house-robber/) | Medium |
+| [0213-house-robber-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0213-house-robber-ii/) | Medium |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1668-maximum-repeating-substring](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1668-maximum-repeating-substring/) | Easy |
@@ -171,6 +172,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0198-house-robber](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0198-house-robber/) | Medium |
+| [0213-house-robber-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0213-house-robber-ii/) | Medium |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
