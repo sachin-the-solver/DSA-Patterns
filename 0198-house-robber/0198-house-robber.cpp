@@ -6,9 +6,8 @@ public:
         int a=nums[0];
         int b=max(nums[0],nums[1]);
 
-        for(int i=2;i<=n;i++){
-            int x=0;
-            if(i!=n) x+=nums[i];
+        for(int i=2;i<n;i++){
+            int x=nums[i];
             int c=max(b,a+x);
             a=b;
             b=c;
