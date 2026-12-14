@@ -1,19 +1,21 @@
 class Solution {
 public:
-    int rec(vector<int> &nums,int start,vector<int> &dp,int idx){
-        if(idx<start) return 0;
-        if(dp[idx]!=-1) return dp[idx];
+    int tabulation(vector<int> &nums,int start,int end){
+        int n=end-start+1;
+        vector<int> dp(n+1,0);
+        dp[1]=nums[start];
+        for(int i=2;i<=n;i++){
+            dp[i]=max(dp[i-2]+nums[start+i-1],dp[i-1]);
+        }
 
-        return dp[idx]=max(rec(nums,start,dp,idx-1),nums[idx]+rec(nums,start,dp,idx-2));
+        return dp[n];
     }
     int rob(vector<int>& nums) {
         int n=nums.size();
         if(n==1) return nums[0];
-        vector<int> dp1(n,-1);
-        int a=rec(nums,0,dp1,n-2);
 
-        vector<int> dp2(n,-1);
-        int b=rec(nums,1,dp2,n-1);
+        int a=tabulation(nums,0,n-2);
+        int b=tabulation(nums,1,n-1);
 
         return max(a,b);
     }
