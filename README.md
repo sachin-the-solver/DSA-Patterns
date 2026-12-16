@@ -140,6 +140,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0002-add-two-numbers/) | Medium |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -205,9 +206,14 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 <!---LeetCode Topics End-->
