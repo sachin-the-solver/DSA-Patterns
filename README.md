@@ -140,6 +140,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0002-add-two-numbers/) | Medium |
+| [0138-copy-list-with-random-pointer](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -216,4 +217,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0138-copy-list-with-random-pointer](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 <!---LeetCode Topics End-->
