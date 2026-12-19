@@ -180,6 +180,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0198-house-robber](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0213-house-robber-ii/) | Medium |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
@@ -267,4 +268,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
