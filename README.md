@@ -176,6 +176,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0198-house-robber](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0213-house-robber-ii/) | Medium |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
@@ -191,6 +192,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Greedy
@@ -252,6 +254,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
