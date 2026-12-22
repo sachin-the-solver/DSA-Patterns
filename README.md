@@ -147,6 +147,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0002-add-two-numbers/) | Medium |
 | [0070-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0070-climbing-stairs/) | Easy |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -183,6 +184,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0016-3sum-closest](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0018-4sum/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0198-house-robber](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0198-house-robber/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -261,6 +263,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Stack
