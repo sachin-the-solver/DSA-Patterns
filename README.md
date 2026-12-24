@@ -148,6 +148,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0002-add-two-numbers](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0002-add-two-numbers/) | Medium |
 | [0070-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0319-bulb-switcher](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0319-bulb-switcher/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -307,4 +308,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
