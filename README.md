@@ -158,6 +158,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [1668-maximum-repeating-substring](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -213,11 +214,13 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0016-3sum-closest](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0018-4sum/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0680-valid-palindrome-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
