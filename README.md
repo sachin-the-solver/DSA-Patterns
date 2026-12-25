@@ -150,6 +150,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0070-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0319-bulb-switcher](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -247,11 +248,13 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
@@ -317,4 +320,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0319-bulb-switcher/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
