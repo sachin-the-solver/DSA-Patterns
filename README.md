@@ -207,6 +207,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -232,6 +233,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0018-4sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0018-4sum/) | Medium |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,6 +270,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -324,4 +327,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
