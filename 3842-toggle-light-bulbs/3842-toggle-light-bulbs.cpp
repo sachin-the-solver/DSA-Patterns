@@ -1,15 +1,15 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        unordered_set<int> st;
+        vector<bool> v(101,false);
 
-        for(int x:bulbs){
-            if(st.count(x)) st.erase(x);
-            else st.insert(x);
-        }
+        for(int x:bulbs) v[x]=!v[x];
 
-        vector<int> ans(st.begin(),st.end());
-        sort(ans.begin(),ans.end());
+        vector<int> ans;
+
+        for(int i=1;i<101;i++){
+            if(v[i]) ans.push_back(i);
+        } 
 
         return ans;
     }
