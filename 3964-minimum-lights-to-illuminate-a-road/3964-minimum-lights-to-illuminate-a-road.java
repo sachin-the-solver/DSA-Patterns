@@ -2,7 +2,7 @@ class Solution {
     public int minLights(int[] lights) {
         int n=lights.length;
 
-        int[] prefix=new int[n+1];
+        int[] prefix=new int[n];
 
         for(int i=0;i<n;i++){
             int v=lights[i];
@@ -11,7 +11,7 @@ class Solution {
             int left=Math.max(i-v,0);
             int right=Math.min(i+v,n-1)+1;
             prefix[left]+=1;
-            prefix[right]-=1;
+            if(right<n) prefix[right]-=1;
         }
 
         for(int i=1;i<n;i++) prefix[i]+=prefix[i-1];
