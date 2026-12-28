@@ -202,6 +202,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0643-maximum-average-subarray-i](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
+| [1094-car-pooling](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1094-car-pooling/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -236,6 +237,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0016-3sum-closest](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0018-4sum/) | Medium |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
+| [1094-car-pooling](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1094-car-pooling/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Matrix
@@ -294,6 +296,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [1094-car-pooling](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1094-car-pooling/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -336,6 +339,11 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1094-car-pooling](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1094-car-pooling/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3894-traffic-signal-color/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1094-car-pooling](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1094-car-pooling/) | Medium |
 <!---LeetCode Topics End-->
