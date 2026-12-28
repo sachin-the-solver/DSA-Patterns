@@ -202,6 +202,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0643-maximum-average-subarray-i](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
+| [1109-corporate-flight-bookings](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -293,6 +294,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [1109-corporate-flight-bookings](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
