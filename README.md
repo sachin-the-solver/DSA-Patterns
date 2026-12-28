@@ -211,6 +211,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -294,6 +295,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0209-minimum-size-subarray-sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
