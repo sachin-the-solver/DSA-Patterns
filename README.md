@@ -144,6 +144,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0141-linked-list-cycle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0141-linked-list-cycle/) | Easy |
 | [0206-reverse-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0206-reverse-linked-list/) | Easy |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
+| [0876-middle-of-the-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -228,6 +229,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0141-linked-list-cycle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0141-linked-list-cycle/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Greedy
