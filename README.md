@@ -141,6 +141,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0002-add-two-numbers/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0138-copy-list-with-random-pointer/) | Medium |
+| [0141-linked-list-cycle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0141-linked-list-cycle/) | Easy |
 | [0206-reverse-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0206-reverse-linked-list/) | Easy |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 ## Math
@@ -224,6 +225,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0015-3sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0018-4sum/) | Medium |
+| [0141-linked-list-cycle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0141-linked-list-cycle/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
@@ -277,6 +279,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0138-copy-list-with-random-pointer/) | Medium |
+| [0141-linked-list-cycle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0141-linked-list-cycle/) | Easy |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -365,4 +368,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
