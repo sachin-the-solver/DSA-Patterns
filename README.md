@@ -207,6 +207,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [1109-corporate-flight-bookings](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -309,6 +310,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0004-median-of-two-sorted-arrays](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
