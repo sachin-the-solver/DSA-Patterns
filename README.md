@@ -170,6 +170,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [1668-maximum-repeating-substring](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -217,6 +218,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
@@ -289,6 +291,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0141-linked-list-cycle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -344,6 +347,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
