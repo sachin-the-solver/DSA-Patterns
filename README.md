@@ -156,6 +156,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0150-evaluate-reverse-polish-notation](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0319-bulb-switcher](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0781-rabbits-in-forest/) | Medium |
 | [3894-traffic-signal-color](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -210,6 +211,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 | [1094-car-pooling](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1094-car-pooling/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1109-corporate-flight-bookings/) | Medium |
@@ -243,6 +245,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0680-valid-palindrome-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sorting
@@ -290,6 +293,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0138-copy-list-with-random-pointer](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0781-rabbits-in-forest/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2262-total-appeal-of-a-string/) | Hard |
