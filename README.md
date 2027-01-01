@@ -210,6 +210,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0198-house-robber](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0198-house-robber/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0213-house-robber-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0213-house-robber-ii/) | Medium |
+| [0215-kth-largest-element-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0746-min-cost-climbing-stairs/) | Easy |
@@ -256,6 +257,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0015-3sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0018-4sum/) | Medium |
+| [0215-kth-largest-element-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0948-bag-of-tokens](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0948-bag-of-tokens/) | Medium |
 | [1094-car-pooling](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1094-car-pooling/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -341,6 +343,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0215-kth-largest-element-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -377,6 +380,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [1094-car-pooling](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1094-car-pooling/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -400,4 +404,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0278-first-bad-version/) | Easy |
+## Quickselect
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
