@@ -180,6 +180,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0070-climbing-stairs/) | Easy |
+| [0085-maximal-rectangle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0085-maximal-rectangle/) | Hard |
 | [0198-house-robber](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0213-house-robber-ii/) | Medium |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
@@ -203,6 +204,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0018-4sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0018-4sum/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0085-maximal-rectangle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0085-maximal-rectangle/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0198-house-robber](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0198-house-robber/) | Medium |
@@ -262,6 +264,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0085-maximal-rectangle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0085-maximal-rectangle/) | Hard |
 | [0221-maximal-square](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0221-maximal-square/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -306,12 +309,14 @@ The goal is not just to solve problems, but to **understand and organize them ef
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0085-maximal-rectangle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0085-maximal-rectangle/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0085-maximal-rectangle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0085-maximal-rectangle/) | Hard |
 | [1124-longest-well-performing-interval](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Prefix Sum
