@@ -330,6 +330,7 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | [0033-search-in-rotated-sorted-array](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0278-first-bad-version/) | Easy |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -390,4 +391,8 @@ The goal is not just to solve problems, but to **understand and organize them ef
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0142-linked-list-cycle-ii/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/sachin-the-solver/DSA-Patterns/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
